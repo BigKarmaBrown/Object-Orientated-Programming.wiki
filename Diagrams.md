@@ -8,6 +8,10 @@ This Collaboration diagram has been made to help in the process of making the fu
 ## UML Class Diagram: _Change Late Fee Penalty_
 
 ## Collaboration Diagram: _Add Book_
+<img width="325" height="156" alt="image" src="https://github.com/user-attachments/assets/416b11d1-500b-49ec-b10b-699166a648f5" />
+
+This collaboration diagram is used to convey the relationship of the function add book and how it calls on the library class and the book class. It takes the book classes values and adds a new instance to the library of a new book.
+
 ## Communication Diagram: _Add Book_
 ## UML Class Diagram: _Add Book_
 
