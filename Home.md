@@ -33,3 +33,36 @@ _Use Case: Description_
 10. Responsive system: Fast response times that work as intended. 
 11. Updates status automatically: For the system to automatically change availability if a book is borrowed or returned.
 12. Notify users: An automatic message to be sent to the users email about overdue books or if their reservation is ready.
+
+
+### Use Case Descriptions (Low)
+_USE CASE: Add book to system - Librarian_
+
+1. Actor: None
+2. System: Displays home menu
+3. Actor: Selects manage system books
+4. System: Offers choices to add or remove books or go back
+5. Actor: Selects add book
+6. System: Prompts for details
+7. Actor: Provides book details
+8. System: Displays info, prompts for verification
+9. Actor: Confirmation
+ 10. System: Displays confirmation
+
+_Extension: After step 9, if choice is false then loop back to step 6_
+
+### Use Case Description 2 (Low)
+_USE CASE: change system late penalty charge - Admin_
+
+1. Actor: None
+2. System: Displays main menu
+3. Actor: Selects change system limitation
+4. System: Displays different limitations that can change
+5. Actor: Select penalty fee
+6. System: Display current penalty fee and prompt for new fee
+7. Actor: Input new value
+8. System: Prompt for verification
+9. Actor: Confirmation
+ 10. System: Display confirmation
+
+_Extension: After step 10, return to step 2_
