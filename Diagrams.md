@@ -1,3 +1,8 @@
+## Use Cases for Library System
+
+<img width="839" height="738" alt="image" src="https://github.com/user-attachments/assets/6190bdfb-239d-4b94-b517-98cbd5ff1fa2" />
+
+
 ## Collaboration Diagram: _Change Late Fee Penalty_
 
 <img width="337" height="146" alt="image" src="https://github.com/user-attachments/assets/b9e4485d-88b3-4663-9f6c-9796994333e7" />
