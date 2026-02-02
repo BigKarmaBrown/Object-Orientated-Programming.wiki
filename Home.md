@@ -1,5 +1,5 @@
 ## **Object-Orientated-Programming**
-This Repository is based on making a a system for a library that is functional. Is is for module at University and to also help me learn the C++ language. It has different types of accounts on the system being User, Librarian and Admin. It can reserve, view and borrow books details and also add accounts. 
+This Repository is based on making a a system for a library that is functional. Is is for module at University and to also help me learn the C++ language. It has different types of accounts on the system being User, Librarian and Admin. It should have the capabilities of an actual library scaled down. In the development of this I have simultaneously used 2 separate accounts being 'KarmaBrown' for my home PC and 'BigKarmaBrown' for external computers such as laptops or university computers. 
 
 ### Requirements list
 _Requirement -> use Case_ &
