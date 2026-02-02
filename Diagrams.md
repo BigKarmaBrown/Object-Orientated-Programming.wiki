@@ -10,7 +10,9 @@
 This Collaboration diagram has been made to help in the process of making the functional code. It works as a guide to show within the 'Change Late Fee Penalty' which classes will be interacted with to make the function work. This would be showing that the penalty for users will be changed. These penalty's are assigned to the quantity of books overdue.
 
 ## Communication Diagram: _Change Late Fee Penalty_
-## UML Class Diagram: _Change Late Fee Penalty_
+<img width="569" height="248" alt="image" src="https://github.com/user-attachments/assets/6d448aea-df2b-4326-90ed-27dde981120c" />
+
+## Partial Class Diagram: _Change Late Fee Penalty_
 
 ## Collaboration Diagram: _Add Book_
 <img width="325" height="156" alt="image" src="https://github.com/user-attachments/assets/416b11d1-500b-49ec-b10b-699166a648f5" />
@@ -18,9 +20,11 @@ This Collaboration diagram has been made to help in the process of making the fu
 This collaboration diagram is used to convey the relationship of the function add book and how it calls on the library class and the book class. It takes the book classes values and adds a new instance to the library of a new book.
 
 ## Communication Diagram: _Add Book_
-## UML Class Diagram: _Add Book_
+<img width="575" height="232" alt="image" src="https://github.com/user-attachments/assets/fdf4c237-d497-456f-b494-80c8f9c64eaf" />
+
+## Partial Class Diagram: _Add Book_
 
 ## High Level activity diagram: _Borrows book - user_
 ## Low Level activity diagram: _Add account - admin_
 
-## Semi-Class diagram: _System_
+## Class diagram: _System_
