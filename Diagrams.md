@@ -60,4 +60,6 @@ Having a user reserve a book sends a request to librarians that are reviewed to 
 
 ## Low Level activity diagram: _Add account - admin_
 
+
+
 ## Class diagram: _System_
