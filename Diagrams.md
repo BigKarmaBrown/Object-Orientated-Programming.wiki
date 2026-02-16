@@ -24,6 +24,10 @@ This diagram is used to view the way that the system communicates between the gi
 
 ## Partial Class Diagram: _Change Late Fee Penalty_
 
+<img width="572" height="754" alt="image" src="https://github.com/user-attachments/assets/31436620-6d8d-4814-a1f5-1df678ce1ef6" />
+
+
+
 ## Collaboration Diagram: _Add Book_
 <img width="325" height="156" alt="image" src="https://github.com/user-attachments/assets/416b11d1-500b-49ec-b10b-699166a648f5" />
 
