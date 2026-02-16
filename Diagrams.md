@@ -60,6 +60,8 @@ Having a user reserve a book sends a request to librarians that are reviewed to 
 
 ## Low Level activity diagram: _Add account - admin_
 
+<img width="491" height="758" alt="image" src="https://github.com/user-attachments/assets/8f3912eb-ea2f-4f35-bd2c-9cf2270b681a" />
 
+Adding an account as an admin follows this process as shown. The same process applies to adding librarians. it also conveys the other routes to other subsystems.
 
 ## Class diagram: _System_
