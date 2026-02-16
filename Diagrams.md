@@ -26,7 +26,7 @@ This diagram is used to view the way that the system communicates between the gi
 
 <img width="572" height="754" alt="image" src="https://github.com/user-attachments/assets/31436620-6d8d-4814-a1f5-1df678ce1ef6" />
 
-
+Changing the system limitations is shown on this partial class diagram as an Admin or Librarian can change or add system limitations. This is shown to impact the user from when they borrow the books and use the system. These changes can be shown to be stored within the library class.
 
 ## Collaboration Diagram: _Add Book_
 <img width="325" height="156" alt="image" src="https://github.com/user-attachments/assets/416b11d1-500b-49ec-b10b-699166a648f5" />
@@ -49,6 +49,9 @@ This communication diagram shows the interactions between the components of the 
 
 ## Partial Class Diagram: _Add Book_
 
+<img width="516" height="528" alt="image" src="https://github.com/user-attachments/assets/049000db-1b28-4d2a-8e50-3c9516dac08b" />
+
+This Class diagram is used to convey how a book can be added to the system and is stored in the library. The library also stores the data of the librarian so that account has access to add books.
 ## High Level activity diagram: _Borrows book - user_
 ## Low Level activity diagram: _Add account - admin_
 
