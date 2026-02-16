@@ -52,7 +52,12 @@ This communication diagram shows the interactions between the components of the 
 <img width="516" height="528" alt="image" src="https://github.com/user-attachments/assets/049000db-1b28-4d2a-8e50-3c9516dac08b" />
 
 This Class diagram is used to convey how a book can be added to the system and is stored in the library. The library also stores the data of the librarian so that account has access to add books.
-## High Level activity diagram: _Borrows book - user_
+## High Level activity diagram: _Reserve book - user_
+
+<img width="571" height="659" alt="image" src="https://github.com/user-attachments/assets/4ab33526-21cc-4383-a532-6a4e7ca8b865" />
+
+Having a user reserve a book sends a request to librarians that are reviewed to be approved or declined. Admins are shown on this diagram to make Librarian accounts as they are the only class that can make them. Librarians or the admins can approve of this request from a user.
+
 ## Low Level activity diagram: _Add account - admin_
 
 ## Class diagram: _System_
