@@ -200,7 +200,7 @@ Librarian pointer to find Librarian Name and checks if they are stored. Returns 
 Admin pointer to find Admin Name and checks if they are stored. Returns memory address of that Admin.
 
 ## The Main:  
-      Defines each person in each class and their parameters.
+      Defines each Person/Book in each class and their parameters.
       Displays the login Menu as the starting point of the system.
       Returns nothing.
 
