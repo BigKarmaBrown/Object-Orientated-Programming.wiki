@@ -35,6 +35,9 @@ Throughout the project I had kept everything within 1 file which made navigation
 Most functions that I built had very little roles to fill and would be straight forward. One of my biggest functions is Browse Books Menu as it shows all the books and allows to borrow books. The entire length of the screenshot shows that it was too long to fit on the screen clearly as it was over complicated within if statements as it does so many checks.
 
 
+### Issue 9: 
+### Issue 10: 
+
 # Solutions
 ## Common Issues Solution
 
@@ -44,9 +47,9 @@ The solution to misspelling within string was rigorous testing and peer review. 
 ### Solution 2: Identifier not found
 Fixing identifier not found had a couple of fixes. It would be that I miss-called the function such as from "LateFeePenaltyMenu" to "LatePenaltyMenu". Sometimes it would be that I was calling from another file and at the top I had forgot to reference other header files. A final fix that would work would be the parameters. The parameters would need to exactly match between function prototypes and the actual definition.
 
-### Solution 3
-### Solution 4
-### Solution 5
+### Solution 3: 
+### Solution 4: 
+### Solution 5: 
 
 ## Rare Issues Solution
 ### Solution 6: Scripts continue to loop
@@ -56,7 +59,7 @@ To fix infinite looping of the same menu I used cin.clear(). When a user put som
 ### Solution 7: Making the project modular
 Breaking the file down into smaller ones was one of the longest parts of the project. After being advised to do this in class I was given a demonstration. This was how I started to break it down until later I used a YouTube tutorial to help me when I was going to finish breaking it down. After that there was an issue with parameters that kept on persisting. I used ChatGPT as a tool to help me identify what I was missing. Then I fixed the issue as it was referencing the Library class where all the vectors are stored and what the library object is called (Library& library).
 
-### Solution 8
-### Solution 9
-### Solution 10
+### Solution 8: 
+### Solution 9: 
+### Solution 10: 
 
