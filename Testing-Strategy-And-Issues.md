@@ -12,7 +12,12 @@ A very common issue that was reoccurring was misspelling within string. This wou
 
 Often I would use switch statements for my menus which would call on other menus as seen as in the screenshot. The menu options would not be able find the menus I was referencing. 
 
-### Issue 3: 
+### Issue 3: Calling functions differently
+
+<img width="378" height="269" alt="image" src="https://github.com/user-attachments/assets/dfc9dffd-45f4-4059-8634-c494aece49ed" />
+
+This issue came up a few times as most functions were called in the same way especially within my switch menus. This would be a steep learning curve as it would be a lot of trial and error.
+
 ### Issue 4: 
 ### Issue 5: 
 
@@ -35,7 +40,10 @@ Throughout the project I had kept everything within 1 file which made navigation
 Most functions that I built had very little roles to fill and would be straight forward. One of my biggest functions is Browse Books Menu as it shows all the books and allows to borrow books. The entire length of the screenshot shows that it was too long to fit on the screen clearly as it was over complicated within if statements as it does so many checks.
 
 
-### Issue 9: 
+### Issue 9: Iterators
+<img width="431" height="88" alt="image" src="https://github.com/user-attachments/assets/1cd7e58a-8e9b-4021-8269-c39007f5b397" />
+When working on the removeBook() and removeUser() functions I could not think of a way to delete users. The closest I have to this would be accessing Books and printing their details by printing and checking each attribute. I wanted to to access the User/Book by its name and and have a second authentication as their might be multiple with the same name.
+
 ### Issue 10: 
 
 # Solutions
@@ -47,7 +55,9 @@ The solution to misspelling within string was rigorous testing and peer review. 
 ### Solution 2: Identifier not found
 Fixing identifier not found had a couple of fixes. It would be that I miss-called the function such as from "LateFeePenaltyMenu" to "LatePenaltyMenu". Sometimes it would be that I was calling from another file and at the top I had forgot to reference other header files. A final fix that would work would be the parameters. The parameters would need to exactly match between function prototypes and the actual definition.
 
-### Solution 3: 
+### Solution 3: Calling functions differently
+Calling functions in different ways made it more understandable on how to call from classes. As seen in the screenshot on Issue 3 I was calling the function but it was inside of the Library class. I had to call it as Library.removeUser(). This would work as there was also no parameters when defined. Where as the AddAccountMenu() called on the library within its parameters as it is accessing the library object which stores all the vectors.
+
 ### Solution 4: 
 ### Solution 5: 
 
@@ -59,7 +69,12 @@ To fix infinite looping of the same menu I used cin.clear(). When a user put som
 ### Solution 7: Making the project modular
 Breaking the file down into smaller ones was one of the longest parts of the project. After being advised to do this in class I was given a demonstration. This was how I started to break it down until later I used a YouTube tutorial to help me when I was going to finish breaking it down. After that there was an issue with parameters that kept on persisting. I used ChatGPT as a tool to help me identify what I was missing. Then I fixed the issue as it was referencing the Library class where all the vectors are stored and what the library object is called (Library& library).
 
-### Solution 8: 
-### Solution 9: 
+### Solution 8: Spaghetti code
+
+To manage the spaghetti code into something readable I simplified parts of it and placed checks after each other rather than wrapping if statements inside of one another. I moved a lot of the logic into a printAllBooks() function inside of the Users class. This made the menu shorter. I then moved the reserve logic after the borrow logic rather than checking at the same time as it only needs to be accessed if they are not at the max books borrowed and the book is already borrowed. Now also at every point it displays a different message, this was if an error occurs I can find out where it went wrong.
+
+### Solution 9: Iterators
+
+Iterators was difficult to implement as they were new to me. To fix this I followed and watched a tutorial which showed me how to go through a Class one by one and compare values to local variables. Users.erase(it); was recommended on a website called GeeksForGeeks.
 ### Solution 10: 
 
