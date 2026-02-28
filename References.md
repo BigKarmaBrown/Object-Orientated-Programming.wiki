@@ -9,6 +9,12 @@ This tool has been used on a handful of occasions but not for replacing my role 
 ### 3. YouTube video
 Once I had started breaking my project down into smaller, more modular files I wasn't to confident if I was doing it correct. I kept confusing myself with the difference between (.h) and (.cpp) files. I also thought that both files had to reference each other such as Example.cpp and Example.h both had to refence each other. This YouTube video helped guide me.
 
+### 4. YouTube video
+I used this YouTube video to understand iterators. I was suggested to use iterators to look through a Class to compare. I used this for my removeBook() and removeUser() functions. It was a basic video to help understand core ideas. I used some of the logic near the end of the video in my own Library system.
+
+### 5. GeeksforGeeks article
+This website was used for one line of my code as it showed me how to erase using an iterator. It was the final piece I needed to finish my remove functions.
+
 
 # References Harvard Style
 
@@ -33,3 +39,19 @@ Coding with Murat, 2021. How to Split C++ Code into Header (.h) and Source (.cpp
 Available at: https://www.youtube.com/watch?v=4D30cydsbYk
 
 (Accessed: 20 February 2026)
+
+### 4. YouTube video
+
+(2759), n.d. Iterators in C++ – Easy Tutorial. [YouTube video]
+
+Available at: https://www.youtube.com/watch?v=Qk9A5izUERQ
+
+(Accessed: 26 February 2026)
+
+### 5. GeeksforGeeks article
+
+GeeksforGeeks, n.d. Erase Range of Elements From List Using Iterators in C++ STL.
+
+Available at: https://www.geeksforgeeks.org/erase-range-of-elements-from-list-using-iterators-in-cpp-stl/
+
+(Accessed: 26 February 2026)
