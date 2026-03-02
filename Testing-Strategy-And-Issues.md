@@ -2,12 +2,12 @@
 
 | ****Test Number**** | ****Test Case**** | ****Input(s)**** | ****Expected Outcome**** | ****Actual outcome**** | ****Pass/Fail**** | Corrective Measure |
 |---------------------|-------------------|------------------|--------------------------|------------------------|--------------------------|--------------------|
-| 1 | Borrow book |String| Outputs “Invalid Input” | Reprints Menu Repeatedly | Fail | Not filled in yet |
-| 2 | Log In | Not yes or no| Outputs “Invalid Input” | Outputs “Invalid Input” | Pass |  Not filled in yet |
-| 3 | Change System limitation |1| Changes to change maximum books borrowed menu | Output “Change Borrowing Books limit” twice and wouldn’t accept input | Fail | Not filled in yet |
-| 4 | Add Account |Valid name, User ID and Passkey| Adds Account that can log in | Account Added successfully | Pass | Not filled in yet |
-| 5 | Add Admin via Admin |Valid name, User ID and Passkey | Adds Admin that can access all privileges |Adds Admin that can access all privileges | Pass | Not filled in yet |
-| 6 | Not filled in yet |Not filled in yet| Not filled in yet | Not filled in yet | Fail/Pass | Not filled in yet |
+| 1 | Borrow book |String| Outputs “Invalid Input” | Reprints Menu Repeatedly | Fail | Changed the system to take books based on name rather than book ID |
+| 2 | Log In | Not yes or no| Outputs “Invalid Input” | Outputs “Invalid Input” | Pass |  N/A |
+| 3 | Change System limitation |1| Changes to change maximum books borrowed menu | Output “Change Borrowing Books limit” twice and wouldn’t accept input | Fail | System now displays options and takes input|
+| 4 | Add Account |Valid name, User ID and Passkey| Adds Account that can log in | Account Added successfully | Pass | N/A |
+| 5 | Add Admin via Admin |Valid name, User ID and Passkey | Adds Admin that can access all privileges |Adds Admin that can access all privileges | Pass | N/A |
+| 6 | Log In | Input a string on the passkey log in| Would not display anything | Repeatedly printed "Enter user passkey" | Fail | Not filled in yet |
 | 7 | Not filled in yet |Not filled in yet| Not filled in yet | Not filled in yet | Fail/Pass | Not filled in yet |
 | 8 | Not filled in yet |Not filled in yet| Not filled in yet | Not filled in yet | Fail/Pass | Not filled in yet |
 | 9 | Not filled in yet |Not filled in yet| Not filled in yet | Not filled in yet | Fail/Pass | Not filled in yet |
