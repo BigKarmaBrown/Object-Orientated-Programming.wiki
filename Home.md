@@ -17,6 +17,10 @@ _N/A == Non-Function_
 11. Updates status automatically  -> N/A
 12. Notify users  -> N/A
 
+### Requirements list per Role
+Users: 1, 2, 3, 9, 10 , 11, 12
+Librarians: 1, 2, 3, 4, 5, 6, 9, 10 , 11, 12
+Admins: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 , 11, 12
 
 ### Use Case Descriptions 
 _Use Case: Description_
