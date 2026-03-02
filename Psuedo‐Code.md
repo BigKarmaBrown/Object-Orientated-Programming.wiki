@@ -208,6 +208,29 @@ Admin pointer to findAdminFunction that cannot be changed. References the string
 ### Reservations Menu:
 ### View Report:
 ### Change system limitations menu:
+### Change Books Limit Menu
+### Change Late Penalty Menu
+### Change Reservations Expirations Menu
+### Get Borrowed Limit
+### Get Late Fee Penalty
+### Get Reservation Expiration
+### Set Borrow limit
+### Set late Fee Penalty
+### Set Reservation Expiration
+### Print All Books
+### Get Book Author
+### Get Book ID
+### Get Book Name
+### Get Borrowed
+### Get Reserved
+### Set Book Author
+### Set Book ID
+### Set Book Name
+### Set Borrowed
+### Set Reserved
+### Find Admin By Name
+### Find Librarian by Name
+### Find User By Name
 
 ## The Main:  
       Defines each Person/Book in each class and their parameters.
