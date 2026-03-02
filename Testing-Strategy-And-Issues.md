@@ -2,13 +2,13 @@
 
 | ****Test Number**** | ****Test Case**** | ****Input(s)**** | ****Expected Outcome**** | ****Actual outcome**** | ****Pass/Fail**** | Corrective Measure |
 |---------------------|-------------------|------------------|--------------------------|------------------------|--------------------------|--------------------|
-| 1 | Borrow book |String| Outputs “Invalid Input” | Reprints Menu Repeatedly | Fail | Changed the system to take books based on name rather than book ID |
+| 1 | Borrow book | String | Outputs “Invalid Input” | Reprints Menu Repeatedly | Fail | Changed the system to take books based on name rather than book ID |
 | 2 | Log In | Not yes or no| Outputs “Invalid Input” | Outputs “Invalid Input” | Pass |  N/A |
 | 3 | Change System limitation |1| Changes to change maximum books borrowed menu | Output “Change Borrowing Books limit” twice and wouldn’t accept input | Fail | System now displays options and takes input|
 | 4 | Add Account |Valid name, User ID and Passkey| Adds Account that can log in | Account Added successfully | Pass | N/A |
 | 5 | Add Admin via Admin |Valid name, User ID and Passkey | Adds Admin that can access all privileges |Adds Admin that can access all privileges | Pass | N/A |
 | 6 | Log In | Input a string on the passkey log in| Would not display anything | Repeatedly printed "Enter user passkey" | Fail | Not filled in yet |
-| 7 | Not filled in yet |Not filled in yet| Not filled in yet | Not filled in yet | Fail/Pass | Not filled in yet |
+| 7 | Borrow Book | Book title | Displays message that book was borrowed | Reprints menu | Fail | Not filled in yet |
 | 8 | Not filled in yet |Not filled in yet| Not filled in yet | Not filled in yet | Fail/Pass | Not filled in yet |
 | 9 | Not filled in yet |Not filled in yet| Not filled in yet | Not filled in yet | Fail/Pass | Not filled in yet |
 | 10 | Not filled in yet |Not filled in yet| Not filled in yet | Not filled in yet | Fail/Pass | Not filled in yet |
@@ -62,7 +62,10 @@ Most functions that I built had very little roles to fill and would be straight 
 <img width="431" height="88" alt="image" src="https://github.com/user-attachments/assets/1cd7e58a-8e9b-4021-8269-c39007f5b397" />
 When working on the removeBook() and removeUser() functions I could not think of a way to delete users. The closest I have to this would be accessing Books and printing their details by printing and checking each attribute. I wanted to to access the User/Book by its name and and have a second authentication as their might be multiple with the same name.
 
-### Issue 10: 
+### Issue 10: Exception thrown
+<img width="251" height="66" alt="image" src="https://github.com/user-attachments/assets/d48bc909-b234-475f-82ad-42d1ea942fb6" />
+
+Within the change system limitations I found this issue when I tried calling the getlateFeePenalty, getReservationExpiration and getBorrowLimit. This is due to not knowing where to store these variables.
 
 # Solutions
 ## Common Issues Solution
@@ -95,5 +98,6 @@ To manage the spaghetti code into something readable I simplified parts of it an
 
 
 Iterators was difficult to implement as they were new to me. To fix this I followed and watched a tutorial which showed me how to go through a Class one by one and compare values to local variables. Users.erase(it); was recommended on a website called GeeksForGeeks.
-### Solution 10: 
+### Solution 10: Exception thrown
+
 
