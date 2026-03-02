@@ -60,9 +60,9 @@ Admin pointer to findAdminFunction that cannot be changed. References the string
   
 ### User Log In Menu:
 	Asks for Users name.
-	Checks if User s name is a real account.
-	Asks for l User s passkey.
-	Checks if User s passkey is correct.
+	Checks if Users name is a real account.
+	Asks for Users passkey.
+	Checks if Users passkey is correct.
 	If correct details then User main Menu.
         If incorrect details then says that they are wrong and can reinput details.
 
@@ -186,18 +186,28 @@ Admin pointer to findAdminFunction that cannot be changed. References the string
 ### Create Book:
 	Pass new user attributed into parameters defined by User.
 
+### Remove Book:
+   Asks which book to remove and stores variable. 
+   Asks for book ID and stores variable.
+   Displays details and asks for verification.
+      if yes: use an iterator to compare typed details to one stored as book.
+      if no: tells user to try again.
+      else: tells user invalid details.
+
+### Remove User:
+   Asks which user to remove and stores variable. 
+   Asks for users ID and stores variable.
+   Displays details and asks for verification.
+      if yes: use an iterator to compare typed details to one stored as user.
+      if no: tells user to try again.
+      else: tells user invalid details.
+
 
 ## NOT DONE
-### Remove Book:
-### Remove account:
+
 ### Reservations Menu:
 ### View Report:
 ### Change system limitations menu:
-### Remove User:
-
-User pointer to findUserName and checks if they are stored. Returns memory address of that user.  
-Librarian pointer to find Librarian Name and checks if they are stored. Returns memory address of that Librarian.
-Admin pointer to find Admin Name and checks if they are stored. Returns memory address of that Admin.
 
 ## The Main:  
       Defines each Person/Book in each class and their parameters.
