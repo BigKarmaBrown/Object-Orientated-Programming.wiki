@@ -5,7 +5,7 @@ This Repository is based on making a a system for a library that is functional. 
 _Requirement -> use Case_ &
 _N/A == Non-Function_
 1. Log in Users, Librarians and Admins  -> Log In
-2. Browse for books via author, title and availability  -> Browse system
+2. Browse for books via author and title  -> Browse system
 3. Borrow, return and reserve books  -> Manage books 
 4. Add, Update , remove books from the system  -> Change books on system 
 5. Handle borrowing and reservations  -> Manage user requests
