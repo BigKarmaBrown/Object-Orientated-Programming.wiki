@@ -15,6 +15,19 @@ I used this YouTube video to understand iterators. I was suggested to use iterat
 ### 5. GeeksforGeeks article
 This website was used for one line of my code as it showed me how to erase using an iterator. It was the final piece I needed to finish my remove functions.
 
+### 6. GeeksforGeeks article
+
+### 7. GeeksforGeeks article
+
+### 8. Stack Overflow Discussion
+
+### 9. Stack Overflow Discussion
+
+### 10. Microsoft Copilot
+
+### 11. GeeksforGeeks article
+
+### 12. Stack Overflow Discussion
 
 # References Harvard Style
 
@@ -55,3 +68,54 @@ GeeksforGeeks, n.d. Erase Range of Elements From List Using Iterators in C++ STL
 Available at: https://www.geeksforgeeks.org/erase-range-of-elements-from-list-using-iterators-in-cpp-stl/
 
 (Accessed: 26 February 2026)
+
+### 6. GeeksforGeeks article
+GeeksforGeeks, 2026. How to write a Pseudo Code? GeeksforGeeks. 
+
+Available at: https://www.geeksforgeeks.org/how-to-write-a-pseudo-code/
+ 
+(Accessed: 3 March 2026).
+
+### 7. GeeksforGeeks article
+GeeksforGeeks, 2026. find() in C++ STL. GeeksforGeeks. 
+
+Available at: https://www.geeksforgeeks.org/find-in-cpp-stl/
+
+(Accessed: 4 March 2026).
+
+### 8. Stack Overflow Discussion
+Stack Overflow, 2026. Search a vector of objects by object attribute. Stack Overflow. 
+
+Available at: https://stackoverflow.com/questions/
+
+(Accessed: 5 March 2026).
+
+### 9. Stack Overflow Discussion
+Billy O’Neal, 2026. How to stop C++ console application from exiting immediately? Stack Overflow. 
+
+Available at: https://stackoverflow.com/questions/
+ 
+(Accessed: 5 March 2026).
+
+### 10. Microsoft Copilot
+Microsoft Bing Copilot, 2026. User user = library.currentUser; does this work in C++*. 
+
+Available at: https://www.bing.com/copilotsearch?q=User*+user+%3d+library.currentUser%3b+does+this+work+in+C%2b%2b&form=CSBRAND
+ 
+(Accessed: 6 March 2026).
+
+
+### 11. GeeksforGeeks article
+
+GeeksforGeeks, 2026. getline (string) in C++. GeeksforGeeks. 
+
+Available at: https://www.geeksforgeeks.org/getline-string-c/
+ 
+(Accessed: 6 March 2026).
+
+### 12. Stack Overflow Discussion
+Handy Andy, 2026. Forum discussion on C++ pointers. Cplusplus.com. 
+
+Available at: https://cplusplus.com/forum/beginner/277438/
+ 
+(Accessed: 6 March 2026).
