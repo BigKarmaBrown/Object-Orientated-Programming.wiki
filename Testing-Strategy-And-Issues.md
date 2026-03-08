@@ -35,8 +35,12 @@ Often I would use switch statements for my menus which would call on other menus
 
 This issue came up a few times as most functions were called in the same way especially within my switch menus. This would be a steep learning curve as it would be a lot of trial and error.
 
-### Issue 4: 
-### Issue 5: 
+### Issue 4: Formatting
+<img width="940" height="340" alt="image" src="https://github.com/user-attachments/assets/2f58bdb3-855e-4ead-8146-18131aa18607" />
+
+### Issue 5: Returning after input
+<img width="917" height="184" alt="image" src="https://github.com/user-attachments/assets/38238864-170d-4d07-b6fe-9c49d7c31936" />
+
 
 ## Rare Issues
 
@@ -79,8 +83,8 @@ Fixing identifier not found had a couple of fixes. It would be that I miss-calle
 ### Solution 3: Calling functions differently
 Calling functions in different ways made it more understandable on how to call from classes. As seen in the screenshot on Issue 3 I was calling the function but it was inside of the Library class. I had to call it as Library.removeUser(). This would work as there was also no parameters when defined. Where as the AddAccountMenu() called on the library within its parameters as it is accessing the library object which stores all the vectors.
 
-### Solution 4: 
-### Solution 5: 
+### Solution 4: Formatting
+### Solution 5: Returning after input
 
 ## Rare Issues Solution
 ### Solution 6: Scripts continue to loop
