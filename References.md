@@ -16,18 +16,25 @@ I used this YouTube video to understand iterators. I was suggested to use iterat
 This website was used for one line of my code as it showed me how to erase using an iterator. It was the final piece I needed to finish my remove functions.
 
 ### 6. GeeksforGeeks article
+GeeksForGeeks has been very useful for me. This particular article gave me the correct syntax and structure to use when writing pseudo code for this part of the assignment.
 
 ### 7. GeeksforGeeks article
+Using find() was something I did not use in the end as I used a find_if(). It was worth including as when I was researching how to use the find, the find_if worked better in what I was aiming to do as it was a search function. This was because there was a condition for it to match with book names or author names. 
 
 ### 8. Stack Overflow Discussion
+This is the website which showed me how to use a find_if statement as shows how to use one and that I could use within my own project which is still present inside of the SearchBookByName function.
 
 ### 9. Stack Overflow Discussion
+More often than not I wouldn't test my code once the logic had made sense to me so when I started trying to make incorrect inputs it would exit the program. One commenter on this thread posted about pausing to display an error message rather than just refreshing the page. So I have put system"Pause" throughout my project around error messages.
 
 ### 10. Microsoft Copilot
+At a few different points throughout this I have edited how the system remembers who is logged in. Microsoft Copilot explained to me why my logic did not work and helped me to finds a solution. Since then on every main menu it displays who is logged in which helped with debugging. 
 
 ### 11. GeeksforGeeks article
+When making a search function a pattern that emerged was that only one word names would search. This would be due to cin just staking only the first word and voiding the rest. To fix this getLine takes a whole phrase as it counts for whitespaces.
 
-### 12. Stack Overflow Discussion
+### 12. CPlsuPLus.com
+GetLine wouldn't fully work as as it kept displaying an error message. This would be as it already holds onto whatever the previous variable is and does not clear the buffer. using this cin.ignore before getline made the function work how I intended it to 
 
 # References Harvard Style
 
@@ -86,14 +93,14 @@ Available at: https://www.geeksforgeeks.org/find-in-cpp-stl/
 ### 8. Stack Overflow Discussion
 Stack Overflow, 2026. Search a vector of objects by object attribute. Stack Overflow. 
 
-Available at: https://stackoverflow.com/questions/
+Available at: https://stackoverflow.com/questions/15517991/search-a-vector-of-objects-by-object-attribute
 
 (Accessed: 5 March 2026).
 
 ### 9. Stack Overflow Discussion
 Billy O’Neal, 2026. How to stop C++ console application from exiting immediately? Stack Overflow. 
 
-Available at: https://stackoverflow.com/questions/
+Available at: https://stackoverflow.com/questions/2529617/how-to-stop-c-console-application-from-exiting-immediately
  
 (Accessed: 5 March 2026).
 
@@ -113,9 +120,7 @@ Available at: https://www.geeksforgeeks.org/getline-string-c/
  
 (Accessed: 6 March 2026).
 
-### 12. Stack Overflow Discussion
-Handy Andy, 2026. Forum discussion on C++ pointers. Cplusplus.com. 
-
-Available at: https://cplusplus.com/forum/beginner/277438/
+### 12. CPlsuPLus.com
+Handy Andy (2021) getline falling through. Available at: https://cplusplus.com/forum/beginner/277438/
  
 (Accessed: 6 March 2026).
