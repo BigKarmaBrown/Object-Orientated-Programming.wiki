@@ -1,6 +1,8 @@
 ## **Object-Orientated-Programming**
 This Repository is based on making a a system for a library that is functional. Is is for module at University and to also help me learn the C++ language. It has different types of accounts on the system being User, Librarian and Admin. It should have the capabilities of an actual library scaled down. In the development of this I have simultaneously used 2 separate accounts being 'KarmaBrown' for my home PC and 'BigKarmaBrown' for external computers such as laptops or university computers. 
 
+After going through the case study these requirements that I found were the ones that had seemed the most important to me. It articulates what levels of access each of the roles should be able to fill while also showing these non functions. I library system would support many non functions but these 4 seems the most important as its usability would be the reason anyone could easily use the system. If it was difficult no one would use the system on multiple occasions. This is covered by the User friendly non function. A responsive system would allow users to interact with the system in a desired way rather than trying to find alternatives. Updating status automatically is would also need to be highlighted as if multiple users were using the system then then can see if part of the system changes rather than both of them borrowing the same book. Notifying users would be useful as well as it would let them know if they have any outstanding books left to return.
+
 ### Requirements list
 _Requirement -> use Case_ &
 _N/A == Non-Function_
