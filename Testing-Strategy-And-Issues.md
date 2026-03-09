@@ -7,12 +7,12 @@
 | 3 | Change System limitation |1| Changes to change maximum books borrowed menu | Output “Change Borrowing Books limit” twice and wouldn’t accept input | Fail | System now displays options and takes input|
 | 4 | Add Account |Valid name, User ID and Passkey| Adds Account that can log in | Account Added successfully | Pass | N/A |
 | 5 | Add Admin via Admin |Valid name, User ID and Passkey | Adds Admin that can access all privileges |Adds Admin that can access all privileges | Pass | N/A |
-| 6 | Log In | Input a string on the passkey log in| Would not display anything | Repeatedly printed "Enter user passkey" | Fail | Not filled in yet |
-| 7 | Borrow Book | Book title | Displays message that book was borrowed | Reprints menu | Fail | Not filled in yet |
-| 8 | Not filled in yet |Not filled in yet| Not filled in yet | Not filled in yet | Fail/Pass | Not filled in yet |
-| 9 | Not filled in yet |Not filled in yet| Not filled in yet | Not filled in yet | Fail/Pass | Not filled in yet |
-| 10 | Not filled in yet |Not filled in yet| Not filled in yet | Not filled in yet | Fail/Pass | Not filled in yet |
-| 11 | Not filled in yet |Not filled in yet| Not filled in yet | Not filled in yet | Fail/Pass | Not filled in yet |
+| 6 | Log In | Input a string on the passkey log in| Would not display anything | Repeatedly printed "Enter user passkey" | Fail | Changed log in to be passwords rather than passkey |
+| 7 | Borrow Book | Book title | Displays message that book was borrowed | Reprints menu | Fail | Call the print menu rather than define it inside of the menu. Remove the clear screen function |
+| 8 | View Reservation Requests | View menu | Displays all reservation requests | Displays reservation requests | Pass | N/A |
+| 9 | View own books | View own books menu | Display list of books on ownBook vector | Display list of books on ownBook vector | Pass | N/A |
+| 10 | Input invalid details at type menu | 123 | Displays invalid input and returns | System would not take input | Fail | Add system("Pause") and return beneath error prompt |
+| 11 | Exit system | invalid input at login menu | System stops | error message saying to try again | Fail | Add an exit option as part of the menu |
 
 
 # Issues
@@ -38,8 +38,12 @@ This issue came up a few times as most functions were called in the same way esp
 ### Issue 4: Formatting
 <img width="940" height="340" alt="image" src="https://github.com/user-attachments/assets/2f58bdb3-855e-4ead-8146-18131aa18607" />
 
+A seen in the image Came has requested to borrow the book the quickie. It looks awful as it is on different parts of the line. It alos did not break apart different words so it looks like one made up word. 
+
 ### Issue 5: Returning after input
 <img width="917" height="184" alt="image" src="https://github.com/user-attachments/assets/38238864-170d-4d07-b6fe-9c49d7c31936" />
+
+This issue would not let me see if their was an issue with the code or if a task was done successfully. this would be as once completed its message would instantly display and then the next menu would call to clear screen so we do not know how that task was carried out.
 
 
 ## Rare Issues
@@ -64,6 +68,7 @@ Most functions that I built had very little roles to fill and would be straight 
 ### Issue 9: Iterators
 
 <img width="431" height="88" alt="image" src="https://github.com/user-attachments/assets/1cd7e58a-8e9b-4021-8269-c39007f5b397" />
+
 When working on the removeBook() and removeUser() functions I could not think of a way to delete users. The closest I have to this would be accessing Books and printing their details by printing and checking each attribute. I wanted to to access the User/Book by its name and and have a second authentication as their might be multiple with the same name.
 
 ### Issue 10: Exception thrown
@@ -84,7 +89,10 @@ Fixing identifier not found had a couple of fixes. It would be that I miss-calle
 Calling functions in different ways made it more understandable on how to call from classes. As seen in the screenshot on Issue 3 I was calling the function but it was inside of the Library class. I had to call it as Library.removeUser(). This would work as there was also no parameters when defined. Where as the AddAccountMenu() called on the library within its parameters as it is accessing the library object which stores all the vectors.
 
 ### Solution 4: Formatting
+For this issue if it was to display multiple components and attribute I would keep the text on the left side of the screen. if it taking one input I would push it to the middle of the screen. this was it looks simple and easier on the eyes.
+
 ### Solution 5: Returning after input
+To deal with this issue I would use system("Pause") that way we can see if a successful message would display or an error message. This was very useful for user friendliness and debugging.
 
 ## Rare Issues Solution
 ### Solution 6: Scripts continue to loop
@@ -102,6 +110,8 @@ To manage the spaghetti code into something readable I simplified parts of it an
 
 
 Iterators was difficult to implement as they were new to me. To fix this I followed and watched a tutorial which showed me how to go through a Class one by one and compare values to local variables. Users.erase(it); was recommended on a website called GeeksForGeeks.
+
 ### Solution 10: Exception thrown
 
+For this issue I moved the variables into the library class. this was I had a place to access them from and it logically makes sense to store it there. It is stored as a private function within that class and it is defined and has a variable assigned to them giving them a value when you initially launch the system.
 
