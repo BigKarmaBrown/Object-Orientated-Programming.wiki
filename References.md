@@ -86,7 +86,7 @@ Available at: https://www.geeksforgeeks.org/how-to-write-a-pseudo-code/
 ### 7. GeeksforGeeks article
 GeeksforGeeks, 2026. find() in C++ STL. GeeksforGeeks. 
 
-Available at: https://www.geeksforgeeks.org/find-in-cpp-stl/
+Available at: https://www.geeksforgeeks.org/cpp/std-find-in-cpp/
 
 (Accessed: 4 March 2026).
 
