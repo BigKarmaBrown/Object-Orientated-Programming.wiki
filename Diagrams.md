@@ -1,17 +1,17 @@
-## Use Cases for Library System //REWORK
+## Use Cases for Library System 
 
 <img width="839" height="738" alt="image" src="https://github.com/user-attachments/assets/6190bdfb-239d-4b94-b517-98cbd5ff1fa2" />
 
 This use case diagram shows what each level of accessibility each role should have access to. It also conveys the inheritance through the classes and extensions of what else the system should be able to perform. 
 
-## Collaboration Diagram: _Change Late Fee Penalty_//REWORK
+## Collaboration Diagram: _Change Late Fee Penalty_
 
-<img width="337" height="146" alt="image" src="https://github.com/user-attachments/assets/b9e4485d-88b3-4663-9f6c-9796994333e7" />
+<img width="772" height="387" alt="image" src="https://github.com/user-attachments/assets/0b8cf646-45c8-4030-b4ef-0b412d8be723" />
 
 This Collaboration diagram has been made to help in the process of making the functional code. It works as a guide to show within the 'Change Late Fee Penalty' which classes will be interacted with to make the function work. This would be showing that the penalty for users will be changed. These penalty's are assigned to the quantity of books overdue.
 
-## Communication Diagram: _Change Late Fee Penalty_//REWORK
-<img width="569" height="248" alt="image" src="https://github.com/user-attachments/assets/6d448aea-df2b-4326-90ed-27dde981120c" />
+## Communication Diagram: _Change Late Fee Penalty_
+<img width="671" height="265" alt="image" src="https://github.com/user-attachments/assets/42d83641-5e83-40fa-aded-a8ea19db9f75" />
 
 1. Start interface
 2. Select change limits
@@ -58,7 +58,7 @@ This Class diagram is used to convey how a book can be added to the system and i
 
 Having a user reserve a book sends a request to librarians that are reviewed to be approved or declined. Admins are shown on this diagram to make Librarian accounts as they are the only class that can make them. Librarians or the admins can approve of this request from a user.
 
-## Low Level activity diagram: _Add account - admin_//REWORK
+## Low Level activity diagram: _Add account - admin_
 
 <img width="491" height="758" alt="image" src="https://github.com/user-attachments/assets/8f3912eb-ea2f-4f35-bd2c-9cf2270b681a" />
 
