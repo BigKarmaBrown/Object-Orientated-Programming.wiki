@@ -36,6 +36,9 @@ When making a search function a pattern that emerged was that only one word name
 ### 12. CPlsuPLus.com
 GetLine wouldn't fully work as as it kept displaying an error message. This would be as it already holds onto whatever the previous variable is and does not clear the buffer. using this cin.ignore before getline made the function work how I intended it to 
 
+### 11. GeeksforGeeks article
+Towards the end of the process of making the library system, I thought that having the system stay black and white looks boring and generic. This geeks for geeks article gave me the code and explained the colour changing within the console. I experimented with colour schemes as the colours didn't turn out as nice as I had thought. I settled on black text and a yellow background.
+
 # References Harvard Style
 
 
@@ -124,3 +127,11 @@ Available at: https://www.geeksforgeeks.org/getline-string-c/
 Handy Andy (2021) getline falling through. Available at: https://cplusplus.com/forum/beginner/277438/
  
 (Accessed: 6 March 2026).
+
+### 13. GeeksforGeeks article
+
+GeeksforGeeks, 2024. how to change console color in cpp. GeeksforGeeks. 
+
+Available at: https://www.geeksforgeeks.org/cpp/how-to-change-console-color-in-cpp/
+
+(Accessed: 10 March 2026
