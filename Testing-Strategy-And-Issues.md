@@ -13,6 +13,7 @@
 | 9 | View own books | View own books menu | Display list of books on ownBook vector | Display list of books on ownBook vector | Pass | N/A |
 | 10 | Input invalid details at type menu | 123 | Displays invalid input and returns | System would not take input | Fail | Add system("Pause") and return beneath error prompt |
 | 11 | Exit system | invalid input at login menu | System stops | error message saying to try again | Fail | Add an exit option as part of the menu |
+| 12 | Report Menu | Report menu option | Displays overdue books | Dosnt display overdue books | Fail | N/A |
 
 
 # Issues
