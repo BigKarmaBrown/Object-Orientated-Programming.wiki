@@ -31,6 +31,11 @@
         addLibrarian function that can be stored in the Librarian vector.
         addAdmin function that can be stored in the Admin vector.
 
+### Class for Reservation Request:  
+        Pointer to user
+        Pointer to book
+
+
 Call the Library to be a library.
 
 
@@ -149,7 +154,10 @@ Admin pointer to findAdminFunction that canNOt be changed. References the string
       IF case 8: log out of the account and show the user log in menu.
       Default: prompts user to input between 1 and 6.
 
-### Reservations Menu: // Not done
+### Reservations Menu: 
+        Call to print reservation request function.
+	Call to approve reservation request function.
+
 ### Change system limitations menu:
         Display Options FOR change borrowing books limit, Change late penalty, change reservations expiration using a SWITCH statement.
 	IF case 1: display Change Borrowing Books Limit
@@ -172,7 +180,15 @@ Admin pointer to findAdminFunction that canNOt be changed. References the string
         Take input FOR new Reservation Expiration and set current Reservation Expiration to new Reservation Expiration.
 	Display new Reservation Expiration has been changed.
 
+### View report Menu: 
+	FOR every user stored within the Users vector.
+           FOR every book stored in the ownBook Vector inside of users.
+		IF the book is overdue, get user and get book name.
 
+### Change Book Borrow Length Menu:
+        Display current Book borrow length.
+        Take input FOR new Book borrow length and set current Book borrow length to new Book borrow length.
+	Display new Book borrow length has been changed
 
 
 
@@ -226,6 +242,32 @@ Admin pointer to findAdminFunction that canNOt be changed. References the string
       IF YES: use an iterator to compare typed details to one stored as user.
       IF NO: tells user to try again.
       ELSE: tells user invalid details.
+
+### Print Own  Books:  
+	For every book stored in own books accessed by user, display the book name, author and ID.
+
+### Set Colour:
+	Get console output.
+	Set console output to background colour and text colour.
+
+### Request Reservation:  
+      Add ReservationRequest function that can be stored in the ReservationRequest vector.
+
+### Approve Reservation:  	
+	FOR every requests in the ReservationRequest vector
+      IF input of users name is the users name, then set the approval to true, book to reserved and display that the reservation was approved.
+      IF input of books name is the books name, then set the approval to false, book to not reserved and display that the reservation was denied.
+      ELSE: Reservation not found.
+
+### Print Reservation Requests: 
+       FOR I is 0. If I is less than the size of ReseverationRequests, increment I by one. 
+      Display the number of the request, the users name that has requestsed. Also the books name.
+
+### Return Own Books:  
+      Pointer to the books that are in the ownBook vector accessed by the user. 
+      FOR I is 0. If I is less than the size of books,  increment I by one. 
+      IF the input of the name is the same as the books name then set book borrowed, erase the book from own books and display that it has been returned.
+
 
 
 ### View Report: // Not done
@@ -286,4 +328,19 @@ Admin pointer to findAdminFunction that canNOt be changed. References the string
       Defines each Person/Book in each class and their parameters.
       Displays the login Menu as the starting point of the system.
       Returns Nothing.
+
+## Time related functions:
+For some of these functions it would require an element that actually tracks time. I was advised against using time for this project. There is some functions commented out in the code that would rely on time being used. To simulate if books could be over due, the books "1984" and "It" are always set to being overdue.  The report would call to check if users books are overdue so only these 2 books will appear. To change this in the main when defining the books, put a 1 in the empty quotation marks as it would be easiest way to test this.
+
+### Check Over Due To Books:
+	IF the current time is the same as the book due date,
+		Get book name and display  that the book is over due.
+		Display that the user will be fined and get late fee penalty.
+	
+### Decrease Book Due Date:
+	Detect if a day has passed.  
+        FOR every book  stored inside of the book vector. 
+        Set the book due date as the get book due date – 1.
+        IF the current time is greater or equal to the get book due date then set the book as overdue to being true. 
+        Set the book Reservation Expiration as the get Reservation Expiration  – 1.
 
