@@ -140,18 +140,33 @@ Admin pointer to findAdminFunction that canNOt be changed. References the string
         IF incorrect details THEN says that they are wrong and can reinput details.
 
 ### Browse Books Menu:
-        Loops FOR every book stored within the Books library. Outputs book name, ID, author.
+
+	calls to print all books function.
  	Checks IF book is reserved and display IF the book is reserved or Not.
         Checks IF book is borrowed and display IF the book is reserved or Not.
-        Informs user how to borrow a book.
-        Prompts FOR user to input book ID to borrow. 
+       
+        Prompts FOR user to input book name to borrow. 
         Checks IF book is borrowed.
-	YES: display book is already borrowed
-        NO: Book borrowed successfully and stores book in accounts ownBooks vector. Also implements booksBorrowed on their account by 1.
+	
+        IF NO: Book borrowed successfully and stores book in accounts ownBooks vector.  Increments booksBorrowed on their account by 1. Gets Book borrowed length and displays that is how long user has to return the book. Gets BookDueDate and set it to current time + get Book Borrowed Length.
+        IF YES:  Check if user has already got a book reserved.
+ 
+                IF YES: display users can only reserve one book.
+                IF NO: display book is already borrowed then check if book has been reserved.
+              
+                          IF NO: display that a reservation request has been sent and set the users  book reserved to true. 
+                          IF YES: display book is already reserved.
+
+
+
 
 ### View Own Books Menu:	
-       Loop through ownBooks vector FOR each book. Show these books name, author and book ID.
-       IF the user inputs a string THEN go back a menu.
+      IF user has no books, display user has no books.
+      Calls on printOwnBooks function with the current user as the parameter.
+      Takes input of books name.
+      IF book name matches book form ownBook, calls the returnOwnBooks function. 
+      ELSE returns.
+
 
 ### Change Books Menu:
        Use a SWITCH statement to take an integer input. IF not put in correctly THEN clear the input buffer.
@@ -212,7 +227,9 @@ Admin pointer to findAdminFunction that canNOt be changed. References the string
 	IF case 1: display Change Borrowing Books Limit
 	IF case 2: display Change Late penalty Menu
 	IF case 3: display Change Reservation Expiration Menu
-	IF case 4: Go back
+	IF case 4: display Change Book Borrow Length Meru
+        IF case 5: return
+
 
 ### Change Books Limit Menu:
 	Display current books borrowed limit.
