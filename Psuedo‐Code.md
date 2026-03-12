@@ -3,11 +3,13 @@
 	Get and set book name.
 	Get and set book ID.
 	Get and set book author.
-	Set book reserved and borrowed as false.
-	Book constructor with name, ID, author, reserved and borrowed.
+        Get and set book due date.
+	Set book reserved, overdue and borrowed as false.
+	Book constructor with name, ID, author, reserved, dueDate, overDue and borrowed.
 
 ### Class for User:	
 	Public: Get and set user name. 
+            Vector for ownBooks.
             Get and set user ID.
 	        Get and set amount of books reserved as 0.
 	        Get and set amount of books borrowed as 0.
@@ -21,7 +23,7 @@
 ### Class for Admins:
 	Inherit details from librarian.
 
-### Class FOR a Library:
+### Class for a Library:
 	Store all users in <User> vector.
 	Store all books in <Book> vector.
 	Store all librarians in <Librarian> vector.
@@ -30,6 +32,17 @@
         addBook function that can be stored in the Book vector.
         addLibrarian function that can be stored in the Librarian vector.
         addAdmin function that can be stored in the Admin vector.
+
+        Stores Functions of:
+                  
+                  
+                  
+                  
+                  
+                  
+                  
+                  
+                  
 
 ### Class for Reservation Request:  
         Pointer to user
@@ -269,8 +282,6 @@ Admin pointer to findAdminFunction that canNOt be changed. References the string
       IF the input of the name is the same as the books name then set book borrowed, erase the book from own books and display that it has been returned.
 
 
-
-### View Report: // Not done
 ### Get Borrowed Limit: 
 	Return borrowed limit.
 ### Get Late Fee Penalty: 
@@ -308,6 +319,15 @@ Admin pointer to findAdminFunction that canNOt be changed. References the string
 	Borrowed = value.
 ### Set Reserved: 
 	Reserved = value.
+### Set bookDueDate: 
+        bookDueDate = value.
+### Get bookDueDate:
+	Return bookDueDate.
+### Get OverDue:
+	Return OverDue.
+### Set OverDue: 
+	OverDue = value.
+
 ### Find User By Name: 
         FOR every user within the User class, compare their name to name. 
         IF they match return the address of that User.
