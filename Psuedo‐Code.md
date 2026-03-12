@@ -17,11 +17,24 @@
         Private: 
             User pass key and books overdue.
 
+        Stores functions of: 
+        addUser
+        printAllBooks
+        checkPasskey
+
 ### Class for Librarians:
 	Inherit details from user.
+        
+        Stores functions of: 
+        ViewReport
+        addBook
 
 ### Class for Admins:
 	Inherit details from librarian.
+        
+        Stores functions of: 
+        addLibrarian
+        addAdmin
 
 ### Class for a Library:
 	Store all users in <User> vector.
@@ -33,13 +46,36 @@
         addLibrarian function that can be stored in the Librarian vector.
         addAdmin function that can be stored in the Admin vector.
 
+        removeUser function that can be removed from the User vector.
+        removeBook function that can be removed from the User vector.
+        searchBookName
+
+        Store the current active user
         Stores Functions of:
-                  
-                  
-                  
-                  
-                  
-                  
+                   searchBookName
+                   findUserByName                  
+                   findLibrarianByName
+                   findAdminByName
+                   findBookByName
+                   getBorrowedLimit
+                   setBorrowedLimit
+                   getreservationExpiration
+                   setreservationExpiration
+                   getlateFeePenalty
+                   setlateFeePenalty
+                   setBookBorrowedLength
+                   getBookBorrowedLength
+                   decreaseBookDueDate
+                   requestReservation
+                   approveReservation
+                   printReservationRequests
+                   printOwnBooks
+                   returnOwnBooks
+                   checkOverDueToBooks
+                   setCurrentUser
+    
+           Private: 
+                  Borrowed limit, Reservation Expiration, Late Fee penalty and Book Borrowed Length.
                   
                   
                   
