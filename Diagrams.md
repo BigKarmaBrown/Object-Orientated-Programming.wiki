@@ -22,9 +22,9 @@ This Collaboration diagram has been made to help in the process of making the fu
 
 This diagram is used to view the way that the system communicates between the given aspects of users and books. What is displayed on screen for the user is also given.
 
-## Partial Class Diagram: _Change Late Fee Penalty_//REWORK
+## Partial Class Diagram: _Change Late Fee Penalty_
 
-<img width="572" height="754" alt="image" src="https://github.com/user-attachments/assets/31436620-6d8d-4814-a1f5-1df678ce1ef6" />
+<img width="478" height="807" alt="image" src="https://github.com/user-attachments/assets/ee2d47a7-37ce-41b4-9b1e-b047638af3da" />
 
 Changing the system limitations is shown on this partial class diagram as an Admin or Librarian can change or add system limitations. This is shown to impact the user from when they borrow the books and use the system. These changes can be shown to be stored within the library class.
 
@@ -47,9 +47,9 @@ This collaboration diagram is used to convey the relationship of the function ad
 This communication diagram shows the interactions between the components of the system being the Library, Books and the addBook function.
 
 
-## Partial Class Diagram: _Add Book_//REWORK
+## Partial Class Diagram: _Add Book_
 
-<img width="516" height="528" alt="image" src="https://github.com/user-attachments/assets/049000db-1b28-4d2a-8e50-3c9516dac08b" />
+<img width="489" height="799" alt="image" src="https://github.com/user-attachments/assets/9060588e-6c21-4442-8cee-f972097d1115" />
 
 This Class diagram is used to convey how a book can be added to the system and is stored in the library. The library also stores the data of the librarian so that account has access to add books.
 ## High Level activity diagram: _Reserve book - user_
@@ -64,4 +64,8 @@ Having a user reserve a book sends a request to librarians that are reviewed to 
 
 Adding an account as an admin follows this process as shown. The same process applies to adding librarians. it also conveys the other routes to other subsystems.
 
-## Class diagram: _System_//REWORK
+## Class diagram: _System_
+<img width="1165" height="775" alt="image" src="https://github.com/user-attachments/assets/d4933bfe-d064-45f2-a5c4-fa1868e24b3e" />
+
+
+This complete class diagram conveys how the entire system operates from storing data within the library to sending reservation requests. It displays all the classes values and functions. It has one error which I could not find a solution for which is that librarians and admins can approve of reservation requests. The only way to add this would be for lines to cross which would make the display messy and confusing to follow. It shows aggregation and composition, multiplicity, inheritance and association.
